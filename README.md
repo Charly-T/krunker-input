@@ -2,6 +2,8 @@
 
 A KrunkScript-based input system for Krunker.io that provides an in-game text input interface.
 
+![Texto Alternativo](media/input.png)
+
 ## Overview
 
 This project implements a custom text input system that can be used within Krunker.io maps. It creates an overlay input box that players can type into, with support for various keyboard inputs and customizable appearance.
