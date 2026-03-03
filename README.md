@@ -2,7 +2,7 @@
 
 A KrunkScript-based input system for Krunker.io that provides an in-game text input interface.
 
-![Texto Alternativo](media/input.png)
+![Input screenshot](media/input.png)
 
 ## Overview
 
